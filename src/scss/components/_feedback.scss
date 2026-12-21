@@ -1,0 +1,142 @@
+.feedback {
+  padding-bottom: 5rem;
+
+  @include mobile {
+    padding-bottom: 3rem;
+  }
+
+  &__banner {
+    padding: 1.5rem 0;
+    background-color: var(--divider-bg);
+    transition: background-color 0.3s ease;
+
+    @include mobile {
+      padding: 1.15rem 0;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.85rem;
+    line-height: 1.25;
+    color: var(--text-main);
+    transition: color 0.3s ease;
+
+    @include tablet {
+      font-size: 1.55rem;
+    }
+
+    @include mobile {
+      font-size: 1.25rem;
+    }
+  }
+
+  &__container {
+    padding-top: 2.75rem;
+
+    @include mobile {
+      padding-top: 1.75rem;
+    }
+  }
+
+  &__subtitle {
+    margin: 0 0 2.5rem;
+    max-width: 680px;
+    font-weight: 500;
+    font-size: 1.35rem;
+    line-height: 1.4;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+
+    @include tablet {
+      margin-bottom: 2rem;
+      font-size: 1.2rem;
+    }
+
+    @include mobile {
+      margin-bottom: 1.5rem;
+      font-size: 1.05rem;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+    border: 1px solid var(--divider-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 580px;
+    box-shadow: 0 4px 16px rgba(30, 41, 59, 0.04);
+    background-color: var(--bg-surface);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+
+    @include mobile {
+      padding: 1.25rem;
+      gap: 1.1rem;
+    }
+  }
+
+  &__label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  &__label-text {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    transition: color 0.3s ease;
+  }
+
+  &__input,
+  &__textarea {
+    border: 1px solid var(--divider-bg);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    width: 100%;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    background-color: var(--bg-main);
+    transition: border-color 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+
+    &::placeholder {
+      color: var(--text-secondary);
+      opacity: 0.7;
+    }
+
+    &:focus {
+      outline: none;
+      border-color: var(--accent-color);
+    }
+  }
+
+  &__textarea {
+    min-height: 110px;
+    resize: vertical;
+  }
+
+  &__btn {
+    margin-top: 0.5rem;
+    border-radius: 8px;
+    padding: 0.85rem 1.5rem;
+    width: 100%;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: center;
+    color: #fff;
+    background-color: var(--accent-color);
+    transition: opacity 0.2s ease, transform 0.15s ease;
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &:active {
+      transform: scale(0.99);
+    }
+  }
+}

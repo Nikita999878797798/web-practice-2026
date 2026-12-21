@@ -1,0 +1,62 @@
+<section class="feedback" id="contacts">
+  <div class="feedback__banner">
+    <div class="container">
+      <h2 class="feedback__title">Есть предложения?</h2>
+    </div>
+  </div>
+
+  <div class="container feedback__container">
+    <p class="feedback__subtitle">
+      Если у вас есть какие то предложения,<br>
+      идеи или проблемы, свяжитесь с нами.
+    </p>
+
+    <form action="send_feedback.php" method="POST" class="feedback__form">
+      <label class="feedback__label">
+        <span class="feedback__label-text">Ваше имя или название компании</span>
+        <input
+          type="text"
+          name="client_name"
+          class="feedback__input"
+          placeholder='Пример: Иван / ООО "Контакт"'
+          required
+        >
+      </label>
+
+      <label class="feedback__label">
+        <span class="feedback__label-text">Номер телефона</span>
+        <input
+          type="tel"
+          name="phone"
+          class="feedback__input"
+          placeholder="Пример: +7 000 000 0000"
+          required
+        >
+      </label>
+
+      <label class="feedback__label">
+        <span class="feedback__label-text">Электронная почта</span>
+        <input
+          type="email"
+          name="email"
+          class="feedback__input"
+          placeholder="Пример: IvanDmitriev@gmail.com"
+          required
+        >
+      </label>
+
+      <label class="feedback__label">
+        <span class="feedback__label-text">Комментарий</span>
+        <textarea
+          name="comment"
+          class="feedback__textarea"
+          placeholder="Ваш комментарий..."
+          rows="4"
+          required
+        ></textarea>
+      </label>
+
+      <button type="submit" class="btn-reset feedback__btn">Отправить</button>
+    </form>
+  </div>
+</section>
