@@ -10,3 +10,33 @@
   // colors
   --light-color: #fff;
 }
+
+// ========== ШРИФТЫ И ОТСТУПЫ ==========
+$font-main: 'Montserrat', sans-serif;
+$font-size-base: 16px;
+$gap-sm: 0.5rem;
+$gap-md: 1rem;
+$gap-lg: 2rem;
+
+// ========== ЦВЕТА ТЕМ (CSS VARIABLES) ==========
+:root {
+  --bg-main: #f8fafc;
+  --bg-surface: #fff;
+  --divider-bg: #e2e8f0;
+  --text-main: #1e293b;
+  --text-secondary: #475569;
+  --accent-color: #0284c7;
+  --avatar-bg: #d9d9d9;
+  --header-shadow: 0 2px 12px rgba(30, 41, 59, 0.06);
+}
+
+[data-theme="dark"] {
+  --bg-main: #0f172a;
+  --bg-surface: #1e293b;
+  --divider-bg: #334155;
+  --text-main: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-color: #38bdf8;
+  --avatar-bg: #475569;
+  --header-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
