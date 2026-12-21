@@ -33,11 +33,18 @@
 
     <nav class="header__nav" data-menu>
       <ul class="header__list">
-        <li class="header__item"><a href="#main" class="header__link" data-menu-item>Главная</a></li>
-        <li class="header__item"><a href="#about" class="header__link" data-menu-item>О нас</a></li>
-        <li class="header__item"><a href="#services" class="header__link" data-menu-item>Услуги</a></li>
-        <li class="header__item"><a href="#catalog" class="header__link" data-menu-item>Каталог</a></li>
-        <li class="header__item"><a href="#contacts" class="header__link" data-menu-item>Контакты</a></li>
+        <li class="header__item">
+          <a href="#catalog" class="header__link" data-menu-item>Каталог</a>
+        </li>
+        <li class="header__item">
+          <a href="#contacts" class="header__link" data-menu-item>Контакты</a>
+        </li>
+        <li class="header__item">
+          <button type="button" class="btn-reset header__link header__cart-trigger" data-cart-open>
+            <span>Корзина</span>
+            <span class="header__cart-badge" data-cart-count>0</span>
+          </button>
+        </li>
       </ul>
     </nav>
   </div>
