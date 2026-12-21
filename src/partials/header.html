@@ -1,7 +1,44 @@
 <header class="header">
-  <div class="container">
-    <nav class="header_nav">
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, dignissimos impedit facilis, repellat porro vitae iste eum, laborum accusantium veritatis debitis odit! At molestias rerum illo aliquid amet explicabo ea.</p>
+  <div class="container header__container">
+    <a href="#" class="header__logo">
+      <img src="img/CleanHouse__logo.png" alt="Логотип Чистый Дом" class="header__logo-img">
+      <span class="header__logo-text">ЧИСТЫЙ ДОМ</span>
+    </a>
+
+    <div class="header__right">
+      <button class="btn-reset header__theme-btn" type="button" aria-label="Переключить тему" data-theme-toggle>
+        <svg class="header__theme-icon header__theme-icon--sun" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+
+        <svg class="header__theme-icon header__theme-icon--moon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <a href="login.html" class="header__login-btn">Войти</a>
+
+      <button class="btn-reset burger" aria-label="Открыть меню" aria-expanded="false" data-burger>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+
+    <nav class="header__nav" data-menu>
+      <ul class="header__list">
+        <li class="header__item"><a href="#main" class="header__link" data-menu-item>Главная</a></li>
+        <li class="header__item"><a href="#about" class="header__link" data-menu-item>О нас</a></li>
+        <li class="header__item"><a href="#services" class="header__link" data-menu-item>Услуги</a></li>
+        <li class="header__item"><a href="#catalog" class="header__link" data-menu-item>Каталог</a></li>
+        <li class="header__item"><a href="#contacts" class="header__link" data-menu-item>Контакты</a></li>
+      </ul>
     </nav>
   </div>
 </header>
